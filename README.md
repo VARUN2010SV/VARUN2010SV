@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Varun 👋
 
-<!--
-**VARUN2010SV/VARUN2010SV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Class 11 student at Santhanam Vidyalaya** and an independent builder exploring **AI/ML, Ethical Hacking, Electronics, and 3D Modeling**. I love turning ideas into real hardware builds, scripts, and Roblox experiences.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🏫 Studying in **Class 11** at **Santhanam Vidyalaya** (preparing for **JEE**)
+- ⚡ Built **100+ Electronics & 3D Modeling** projects
+- 💻 Completed **Python** & **HTML**; building games in **Lua (Roblox Studio)**
+- 🔐 Currently learning **Ethical Hacking** & **AI / Machine Learning**
+- 🤝 Active contributor in **`deepseek-ai/DeepSeek-V3`** discussions and issues
+- 🎬 Content creator at **[@ObbyPlotTwist](https://www.youtube.com/@ObbyPlotTwist)**
+
+---
+
+### 🛠️ Tech Stack & Interests
+
+| Area | Tools & Skills |
+| :--- | :--- |
+| **Languages** | Python, HTML, Lua |
+| **Domains** | AI / ML, Ethical Hacking (Learning), Electronics |
+| **Design & 3D** | 3D Modeling, Roblox Studio |
+| **Open Source** | Issue reporting & testing (`@deepseek-ai`) |
+
+---
+
+### 📊 GitHub Stats
